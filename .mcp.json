@@ -2,7 +2,7 @@
   "mcpServers": {
     "deviantly": {
       "type": "http",
-      "url": "https://mcp.deviantly.ai/mcp"
+      "url": "https://mcp.deviantly.ai/mcp/trend-radar"
     }
   }
 }
