@@ -1,0 +1,21 @@
+{
+  "name": "deviantly-trend-radar",
+  "displayName": "Deviantly \u2013 Trend Radar",
+  "version": "0.1.0",
+  "description": "Spot rising multi-creator trends across TikTok, YouTube Shorts and Instagram Reels, explain why they spread, judge trend-or-fad velocity, and filter by country.",
+  "author": {
+    "name": "Deviantly",
+    "url": "https://deviantly.ai/claude"
+  },
+  "homepage": "https://deviantly.ai/claude",
+  "license": "MIT",
+  "keywords": [
+    "trends",
+    "trend-radar",
+    "tiktok",
+    "youtube-shorts",
+    "instagram-reels",
+    "breakout",
+    "viral"
+  ]
+}
