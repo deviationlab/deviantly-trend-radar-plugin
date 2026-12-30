@@ -5,7 +5,7 @@ description: Summarize the top rising trends across TikTok, YouTube Shorts, and 
 
 # Trend Brief
 
-1. Use the Deviantly MCP connector (`get_trend_brief` when available; otherwise query `serving.video_radar` / `video_radar` clusters).
+1. Use the Deviantly MCP connector (`get_trend_radar_snapshot` or `get_trend_brief`).
 2. Name each cluster clearly from its member video titles/captions, assign `trend_type` (`news_drama` | `challenge_format` | `story_format` | `product_haul` | `meme_format` | `fandom_edit`).
 3. Drop generic reaction clusters (e.g. "It's a joke", "He loves it") and spam clones (`avg_sim >= 0.94`, fewer than 4 unique creators).
 4. For `breaking_news` / unverified rumors, explicitly label them as unverified circulating reports.
