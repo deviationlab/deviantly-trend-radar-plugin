@@ -1,16 +1,17 @@
 {
-  "name": "deviantly-trend-radar",
-  "displayName": "Deviantly – Trend Radar",
-  "version": "1.0.0",
+  "name": "upblaze",
+  "displayName": "Upblaze",
+  "version": "1.0.1",
   "description": "Discover rising multi-creator social and breaking news trends across TikTok, YouTube Shorts, and Instagram Reels. Summarize daily and weekly trend briefs, explain why topics are spreading, judge trend-or-fad velocity over up to 60 days, filter local trends by country, and search videos by meaning or image description.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "repository": "https://github.com/deviationlab/deviantly-trend-radar-plugin",
+  "repository": "https://github.com/deviationlab/upblaze-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "upblaze",
     "trends",
     "trend-radar",
     "breaking-trends",

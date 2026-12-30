@@ -1,8 +1,8 @@
-# Deviantly – Trend Radar for Claude
+# Upblaze for Claude
 
 **Spot rising short-form trends and breaking topics before everyone else.**
 
-Deviantly Trend Radar brings live multi-creator trend clusters, local viral feeds, 60-day trend velocity curves, and semantic video search into Claude across TikTok, YouTube Shorts, and Instagram Reels.
+Upblaze (by Deviantly) brings live multi-creator trend clusters, local viral feeds, 60-day trend velocity curves, and semantic video search into Claude across TikTok, YouTube Shorts, and Instagram Reels.
 
 [Website](https://deviantly.ai) · [Open the app](https://app.deviantly.ai) · [Plans](https://deviantly.ai/pricing) · [Docs](https://mcp.deviantly.ai/docs) · [Support](https://deviantly.ai/claude/support) · [Privacy](https://deviantly.ai/privacy)
 
@@ -29,13 +29,13 @@ Everyday trend watchers, marketers, social media teams, journalists, researchers
 
 ## How to use
 
-1. Enable **Deviantly – Trend Radar** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-trend-radar --marketplace deviationlab/deviantly-trend-radar-plugin`) and sign in with your Deviantly account via OAuth.
+1. Enable **Upblaze** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install upblaze --marketplace deviationlab/upblaze-claude-plugin`) and sign in with your Deviantly account via OAuth.
 2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
 3. Ask about any country, topic, or visual concept in plain language.
 
 ## Good to know
 
-- Country filters use full English country names (such as `United States`, `Vietnam`, or `United Kingdom`) rather than ISO-2 codes.
+- Country filters accept full English country names (such as `United States`, `Vietnam`, or `United Kingdom`) as well as ISO-2 codes (`US`, `VN`, `GB`).
 - Trend clusters and local feeds focus on the last 1–7 days; use velocity checks for up to 60 days of history.
 - View counts and lifecycle stages reflect observed short-form activity and do not guarantee future performance.
 

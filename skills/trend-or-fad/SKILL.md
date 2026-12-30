@@ -9,4 +9,4 @@ description: Evaluate whether a topic is emerging, peaking, cooling down, or a s
 2. Inspect `Emerging` / `Rising` / `Saturated` counts and day-over-day growth.
 3. Return a clear verdict: `Emerging`, `Accelerating`, `Peaking`, `Cooling / Post-peak`, or `Short-lived Fad`, backed by exact daily numbers.
 
-- Always pass full country names (e.g. `United States`, `Vietnam`, `United Kingdom`).
+- Prefer full country names (e.g. `United States`, `Vietnam`, `United Kingdom`).

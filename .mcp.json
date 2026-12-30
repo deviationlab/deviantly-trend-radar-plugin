@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "deviantly-trend-radar": {
+    "upblaze": {
       "type": "http",
       "url": "https://mcp.deviantly.ai/mcp/trend-radar"
     }
