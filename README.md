@@ -14,7 +14,6 @@ Deviantly Trend Radar brings live multi-creator trend clusters, local viral feed
 | `explain-trend` | Explain what a trend is, where it started, and which videos are driving it | *"Explain why this trend is blowing up and show representative videos."* |
 | `trend-or-fad` | Track daily video count, creators, views, and lifecycle stage over up to 60 days | *"Is 'matcha' a lasting trend or a short-lived fad in the United States over the last 30 days?"* |
 | `local-trends` | Filter top viral short-form videos by country and platform | *"Show the top trending TikTok videos in Vietnam over the last 72 hours."* |
-| `watch-topic` | Check whether a topic is currently spiking vs its 7-day baseline | *"Check if this topic is spiking today compared to the last 7 days."* |
 
 ### Example prompts
 
