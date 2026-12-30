@@ -1,7 +1,7 @@
 {
-  "name": "upblaze",
+  "name": "deviantly-trend-radar",
   "displayName": "Upblaze - Trend Radar",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Discover rising multi-creator social and breaking news trends across TikTok, YouTube Shorts, and Instagram Reels. Summarize daily and weekly trend briefs, explain why topics are spreading, judge trend-or-fad velocity over up to 60 days, filter local trends by country, and search videos by meaning or image description.",
   "author": {
     "name": "Deviantly",

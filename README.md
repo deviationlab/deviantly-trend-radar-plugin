@@ -29,7 +29,7 @@ Everyday trend watchers, marketers, social media teams, journalists, researchers
 
 ## How to use
 
-1. Enable **Upblaze** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install upblaze --marketplace deviationlab/upblaze-claude-plugin`) and sign in with your Deviantly account via OAuth.
+1. Enable **Upblaze** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-trend-radar --marketplace deviationlab/upblaze-claude-plugin`) and sign in with your Deviantly account via OAuth.
 2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
 3. Ask about any country, topic, or visual concept in plain language.
 
