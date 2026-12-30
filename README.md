@@ -1,4 +1,4 @@
-# Upblaze for Claude
+# Upblaze - Trend Radar for Claude
 
 **Spot rising short-form trends and breaking topics before everyone else.**
 
